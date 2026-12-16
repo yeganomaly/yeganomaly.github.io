@@ -22,6 +22,19 @@
 
 window.YEGANOMALY_WORK = [
   {
+    title: "NUBIO — AI Agency",
+    type: "build log",
+    date: "2026-12",
+    status: "live",
+    summary: "A Persian RTL AI-agency site with a living ghost mascot, a 3-step onboarding flow and a personalised dashboard — rebuilt on Next.js, React 19, Tailwind 4 and shadcn/ui.",
+    categories: ["ai agents", "vibe coding", "design"],
+    tags: ["next.js", "react", "tailwind", "shadcn/ui", "rtl"],
+    links: [
+      { label: "live site", url: "https://yeganomaly.github.io/nubio/" },
+      { label: "source", url: "https://github.com/yeganomaly/nubio" }
+    ]
+  },
+  {
     title: "Hermes Agent Setup",
     type: "build log",
     date: "2026-08",
